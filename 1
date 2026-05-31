@@ -1,0 +1,1 @@
+SELECT u.id, u.username, u.email, COUNT(m.id) as member_count FROM users u LEFT JOIN members m ON u.id=m.user_id GROUP BY u.id HAVING member_count ; 
